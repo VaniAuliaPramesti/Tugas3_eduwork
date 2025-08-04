@@ -1,0 +1,50 @@
+.table{
+    border: 1px;
+    background-color: aqua;
+    border-color: black;
+}
+
+.list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: blue;
+    opacity: 0.6;
+    border-radius: 5px;
+}
+
+.li {
+    margin: 10px;
+    float: left;
+    color: white;
+    font-family: Arial;
+    padding: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.li2{
+    margin: 10px;
+    float: inline-end;
+    color: white;
+    font-family: Arial;
+    padding: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+@media (max-width: 600px) {
+  td {
+    width: 100% !important;
+    display: block;
+  }
+
+  td img {
+    width: 80% !important;
+  }
+
+  td h3, td p {
+    font-size: 14px;
+  }
+}
